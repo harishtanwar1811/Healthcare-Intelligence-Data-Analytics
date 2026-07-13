@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "SpecimenCheckIn.Api.Controllers.ManifestsController",
+    "Method": "ListManifests",
+    "RelativePath": "Manifests",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpecimenCheckIn.Api.Controllers.ManifestsController",
+    "Method": "GetManifest",
+    "RelativePath": "Manifests/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpecimenCheckIn.Api.Controllers.ManifestsController",
+    "Method": "CloseManifest",
+    "RelativePath": "Manifests/{id}/close",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpecimenCheckIn.Api.Controllers.ManifestsController",
+    "Method": "FlagSpecimen",
+    "RelativePath": "Manifests/{id}/specimens/{sid}/flag",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "sid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpecimenCheckIn.Api.Controllers.ManifestsController",
+    "Method": "ReceiveSpecimen",
+    "RelativePath": "Manifests/{id}/specimens/{sid}/receive",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "sid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
